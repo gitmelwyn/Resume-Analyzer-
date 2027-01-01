@@ -1,21 +1,19 @@
-# Project Portfolio
+# Resume Analyzer
 
-Live web apps I have designed and built. Each project below links to the running
-website. **Source code is kept in private repositories** — this public portfolio
-contains only descriptions, screenshots and links to the live apps.
+Live web app I built for recruiter screening. The link below opens the running
+website. **The development/source repository is private** — this public page
+contains only the description, screenshots and the live link.
+
+**Live app:** <https://resume-analyzer-melwyn.vercel.app>
 
 ---
 
-## Resume Analyzer
-
-**Live app:** <https://resume-analyzer-melwyn.vercel.app>
+## What it does
 
 A recruiter screening workspace that compares a company's requirement sheet with
 an applicant sheet and suggests **Accept**, **Review** or **Decline** for every
 applicant. The recruiter reviews the evidence, records the final decision and
 writes a note for every override.
-
-### What it does
 
 - Upload a **company needs sheet** and an **applicant sheet** — Excel (`.xlsx`,
   `.xls`) or CSV, detected by file contents rather than extension.
@@ -34,7 +32,7 @@ writes a note for every override.
   Overrides persist and appear in the export.
 - Works on laptop and phone.
 
-### Screenshots
+## Screenshots
 
 | Upload and recent runs | Ranked results |
 | --- | --- |
@@ -44,7 +42,7 @@ writes a note for every override.
 | --- | --- |
 | <img src="screenshots/resume-applicant-desktop.png" width="480" alt="Resume Analyzer applicant page with requirement evidence, gaps, interview questions and override form"> | <img src="screenshots/resume-results-phone.png" width="200" alt="Resume Analyzer results on a phone"> |
 
-### Built with
+## Built with
 
 Python, Flask, pandas, openpyxl, Firebase Firestore (server-side REST with a
 service account), Google Gemini API (free tier) for judging, plain HTML/CSS/JS,
@@ -52,22 +50,7 @@ deployed on Vercel.
 
 Sample applicants in the screenshots are fictional.
 
----
+## Source code
 
-## Moolya — Bengaluru Property Price Guide
-
-**Live app:** <https://moolya-sepia.vercel.app>
-
-An interactive guide to indicative house and land price ranges across Bengaluru.
-Explore neighbourhoods on a map, compare localities, check Kaveri guidance
-values and estimate quick-sale, fair and high prices.
-
-### Screenshots
-
-| Home and sign-in | Phone view |
-| --- | --- |
-| <img src="screenshots/moolya-home-desktop.png" width="560" alt="Moolya landing page with sign-in form"> | <img src="screenshots/moolya-home-phone.png" width="200" alt="Moolya on a phone"> |
-
-### Built with
-
-Vite web app, Firebase Firestore, interactive OpenStreetMap, deployed on Vercel.
+The full development repository is private to protect the source code. This page
+shares only the live website, screenshots and project description.
