@@ -26,21 +26,24 @@ writes a note for every override.
 - Scores requirements deterministically from the weights: `met`, `partial`,
   `missing` or `unclear`, with transparent decision rules for Accept, Review and
   Decline.
-- Ranks applicants in a results table with filters, sorting and `.xlsx` export.
+- Ranks applicants in a results table with instant decision filtering and sorting,
+  a live applicant count, and `.xlsx` export.
 - Shows a requirement-by-requirement comparison, gaps, up to three interview
-  questions, and an override form that keeps the original AI suggestion visible.
-  Overrides persist and appear in the export.
+  questions, and an override form with live validation that keeps the original AI
+  suggestion visible. Recruiters can copy any evidence quote and move between
+  applicants with on-screen buttons or arrow-key paging. Overrides persist and
+  appear in the export.
 - Works on laptop and phone.
 
 ## Screenshots
 
 | Upload and recent runs | Ranked results |
 | --- | --- |
-| <img src="screenshots/resume-upload-desktop.png" width="480" alt="Resume Analyzer upload page with two file cards and recent runs"> | <img src="screenshots/resume-results-desktop.png" width="480" alt="Resume Analyzer results table showing ranked applicants and decisions"> |
+| <img src="screenshots/resume-upload-desktop.png?v=2" width="480" alt="Resume Analyzer upload page with two file cards and recent runs"> | <img src="screenshots/resume-results-desktop.png?v=2" width="480" alt="Resume Analyzer results table showing ranked applicants, live count and decisions"> |
 
 | Applicant comparison | Phone view |
 | --- | --- |
-| <img src="screenshots/resume-applicant-desktop.png" width="480" alt="Resume Analyzer applicant page with requirement evidence, gaps, interview questions and override form"> | <img src="screenshots/resume-results-phone.png" width="200" alt="Resume Analyzer results on a phone"> |
+| <img src="screenshots/resume-applicant-desktop.png?v=2" width="480" alt="Resume Analyzer applicant page with requirement evidence, copy-quote buttons, interview questions, override form and pager"> | <img src="screenshots/resume-results-phone.png?v=2" width="200" alt="Resume Analyzer results on a phone"> |
 
 ## Built with
 
